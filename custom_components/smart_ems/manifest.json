@@ -1,0 +1,1 @@
+{"domain":"smart_ems","name":"RS EMS","version":"0.1.58","config_flow":true,"dependencies":["frontend","http","websocket_api"],"requirements":[],"codeowners":[],"iot_class":"local_polling","integration_type":"service"}
